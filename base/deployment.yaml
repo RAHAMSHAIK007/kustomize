@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: my-app-container
-        image: my-app-image:latest
+        image: nginx
         ports:
         - containerPort: 80
         env:
